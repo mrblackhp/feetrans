@@ -1,0 +1,8 @@
+{
+  "name": "Remix Điều hành vận tải - Điều xe \u0026 Ghép chuyến",
+  "description": "Hệ thống điều hành vận tải container, quản lý điều xe và ghép chuyến container 20 feet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
